@@ -1,0 +1,519 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/27.0.2 Chrome/134.0.6998.205 Electron/35.3.0 Safari/537.36" version="27.0.2">
+  <diagram id="cj4q24TBlhAt7vIDIpuR" name="Page-1">
+    <mxGraphModel dx="1426" dy="854" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="101" value="Why Position Matters in Language" style="text;html=1;fontSize=20;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="40" y="30" width="500" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="102" value="Same tokens. Different order. Completely different meaning." style="text;html=1;fontSize=14;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="40" y="75" width="600" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="103" value="Sentence 1" style="text;html=1;fontSize=12;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="40" y="115" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="104" value="I" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="40" y="140" width="80" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="105" value="understand" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="130" y="140" width="120" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="106" value="AI" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="260" y="140" width="80" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="107" value="Meaning: A person understands AI" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="40" y="200" width="300" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="108" value="Sentence 2" style="text;html=1;fontSize=12;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="400" y="115" width="120" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="109" value="AI" style="rounded=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=14;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="400" y="140" width="80" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="110" value="understands" style="rounded=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=14;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="490" y="140" width="120" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="111" value="I" style="rounded=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=14;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="620" y="140" width="80" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="112" value="Meaning: AI understands a person" style="rounded=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="400" y="200" width="300" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="113" value="VS" style="text;html=1;fontSize=20;fontStyle=1;fillColor=none;strokeColor=none;align=center;" parent="1" vertex="1">
+          <mxGeometry x="350" y="148" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="120" value="The Transformer Problem" style="text;html=1;fontSize=15;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="40" y="265" width="300" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="121" value="WITHOUT Positional Encoding" style="rounded=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="40" y="300" width="320" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="122" value="I" style="rounded=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=13;" parent="1" vertex="1">
+          <mxGeometry x="40" y="355" width="70" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="123" value="understand" style="rounded=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=13;" parent="1" vertex="1">
+          <mxGeometry x="120" y="355" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="124" value="AI" style="rounded=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=13;" parent="1" vertex="1">
+          <mxGeometry x="240" y="355" width="70" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="125" value="Transformer sees a BAG of tokens - no order - no sequence" style="rounded=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="40" y="410" width="320" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="131" value="WITH Positional Encoding" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="420" y="300" width="320" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="132" value="I&#xa;pos 0" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="420" y="355" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="133" value="understand&#xa;pos 1" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="510" y="355" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="134" value="AI&#xa;pos 2" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="630" y="355" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="135" value="Transformer knows exact position of every token - order preserved" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="420" y="410" width="320" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="140" value="How Positional Encoding Works" style="text;html=1;fontSize=15;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="40" y="480" width="380" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="141" value="Token Embedding&#xa;[0.51, -0.38, 0.83]" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="40" y="515" width="210" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="142" value="+" style="text;html=1;fontSize=24;fontStyle=1;fillColor=none;strokeColor=none;align=center;" parent="1" vertex="1">
+          <mxGeometry x="255" y="525" width="40" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="143" value="Positional Embedding&#xa;[0.00, 1.00, 0.01]" style="rounded=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="300" y="515" width="210" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="144" value="=" style="text;html=1;fontSize=24;fontStyle=1;fillColor=none;strokeColor=none;align=center;" parent="1" vertex="1">
+          <mxGeometry x="515" y="525" width="40" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="145" value="Final Input to Transformer&#xa;[0.51, 0.62, 0.84]" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="560" y="515" width="210" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="146" value="Three types of positional encoding: Sinusoidal (fixed formula) - Learned (trained vectors) - RoPE (rotation in complex space)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fffde7;strokeColor=#f0a30a;fontSize=12;align=left;spacingLeft=10;" parent="1" vertex="1">
+          <mxGeometry x="40" y="590" width="760" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="201" value="Sinusoidal Positional Encoding" style="text;html=1;fontSize=20;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="30" width="500" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="202" value="Attention is All You Need - Vaswani et al. 2017 - Fixed, not learned" style="text;html=1;fontSize=12;fontStyle=2;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="62" width="500" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="203" value="Formula" style="text;html=1;fontSize=13;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="95" width="200" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="204" value="PE(pos, 2i)   = sin( pos / 10000 ^ (2i / d_model) )&#xa;PE(pos, 2i+1) = cos( pos / 10000 ^ (2i / d_model) )" style="rounded=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=12;align=left;spacingLeft=12;fontFamily=Courier New;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="125" width="520" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="205" value="pos = position index of the token in the sequence" style="text;html=1;fontSize=11;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="195" width="420" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="206" value="i = dimension index (even dims use sin, odd dims use cos)" style="text;html=1;fontSize=11;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="215" width="460" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="207" value="d_model = total embedding dimension (e.g. 512)" style="text;html=1;fontSize=11;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="235" width="400" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="210" value="Position x Dimension Matrix (d_model = 8 for illustration)" style="text;html=1;fontSize=13;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="270" width="500" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="211" value="Token / pos" style="rounded=0;fillColor=#1e3a5f;fontColor=#ffffff;strokeColor=#1e3a5f;fontSize=11;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="300" width="110" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="212" value="dim 0 (sin)" style="rounded=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1350" y="300" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="213" value="dim 1 (cos)" style="rounded=0;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1440" y="300" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="214" value="dim 2 (sin)" style="rounded=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1530" y="300" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="215" value="dim 3 (cos)" style="rounded=0;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1620" y="300" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="216" value="dim 4 (sin)" style="rounded=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1710" y="300" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="217" value="dim 5 (cos)" style="rounded=0;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1800" y="300" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="220" value="We / pos 0" style="rounded=0;fillColor=#f5f5f5;strokeColor=#999999;fontSize=11;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="335" width="110" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="221" value="0.000" style="rounded=0;fillColor=#dae8fc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1350" y="335" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="222" value="1.000" style="rounded=0;fillColor=#fff2cc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1440" y="335" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="223" value="0.000" style="rounded=0;fillColor=#dae8fc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1530" y="335" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="224" value="1.000" style="rounded=0;fillColor=#fff2cc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1620" y="335" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="225" value="0.000" style="rounded=0;fillColor=#dae8fc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1710" y="335" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="226" value="1.000" style="rounded=0;fillColor=#fff2cc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1800" y="335" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="230" value="are / pos 1" style="rounded=0;fillColor=#ffffff;strokeColor=#999999;fontSize=11;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="370" width="110" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="231" value="0.841" style="rounded=0;fillColor=#dae8fc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1350" y="370" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="232" value="0.540" style="rounded=0;fillColor=#fff2cc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1440" y="370" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="233" value="0.010" style="rounded=0;fillColor=#dae8fc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1530" y="370" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="234" value="1.000" style="rounded=0;fillColor=#fff2cc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1620" y="370" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="235" value="0.000" style="rounded=0;fillColor=#dae8fc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1710" y="370" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="236" value="1.000" style="rounded=0;fillColor=#fff2cc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1800" y="370" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="240" value="exploring / pos 2" style="rounded=0;fillColor=#f5f5f5;strokeColor=#999999;fontSize=11;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="405" width="110" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="241" value="0.909" style="rounded=0;fillColor=#dae8fc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1350" y="405" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="242" value="-0.416" style="rounded=0;fillColor=#fff2cc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1440" y="405" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="243" value="0.020" style="rounded=0;fillColor=#dae8fc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1530" y="405" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="244" value="1.000" style="rounded=0;fillColor=#fff2cc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1620" y="405" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="245" value="0.000" style="rounded=0;fillColor=#dae8fc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1710" y="405" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="246" value="1.000" style="rounded=0;fillColor=#fff2cc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1800" y="405" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="250" value="vectors / pos 3" style="rounded=0;fillColor=#ffffff;strokeColor=#999999;fontSize=11;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="440" width="110" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="251" value="0.141" style="rounded=0;fillColor=#dae8fc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1350" y="440" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="252" value="-0.990" style="rounded=0;fillColor=#fff2cc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1440" y="440" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="253" value="0.030" style="rounded=0;fillColor=#dae8fc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1530" y="440" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="254" value="1.000" style="rounded=0;fillColor=#fff2cc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1620" y="440" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="255" value="0.000" style="rounded=0;fillColor=#dae8fc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1710" y="440" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="256" value="1.000" style="rounded=0;fillColor=#fff2cc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1800" y="440" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="260" value="Key Observations" style="text;html=1;fontSize=13;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="495" width="250" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="261" value="Every row is UNIQUE - no two positions have the same pattern" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="525" width="420" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="262" value="FIXED - computed by formula, not learned from data" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="570" width="420" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="263" value="Works for ANY sequence length - even lengths not seen in training" style="rounded=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="615" width="420" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="264" value="Low frequency dims (left) change fast. High frequency dims (right) change slowly. Together they create a unique fingerprint per position." style="rounded=1;fillColor=#fffde7;strokeColor=#f0a30a;fontSize=12;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="660" width="660" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="270" value="Wave Pattern Illustration" style="text;html=1;fontSize=12;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1920" y="255" width="280" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="271" value="dim 0 - high frequency (changes rapidly with position)" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1920" y="285" width="380" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="272" value="dim 2 - medium frequency" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1920" y="330" width="380" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="273" value="dim 4 - low frequency (changes slowly with position)" style="rounded=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1920" y="375" width="380" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="274" value="Each dimension oscillates at a different frequency.&#xa;Together they act like a binary clock -&#xa;every position gets a unique combination." style="rounded=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="1920" y="420" width="380" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="301" value="Learned Positional Embeddings" style="text;html=1;fontSize=20;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="2440" y="30" width="500" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="302" value="Used by BERT and GPT-2 - trainable vectors updated during training" style="text;html=1;fontSize=12;fontStyle=2;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="2440" y="62" width="500" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="303" value="Core Idea" style="text;html=1;fontSize=14;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="2440" y="100" width="200" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="304" value="Every position index has its own dedicated embedding vector stored in a trainable lookup table. These vectors are randomly initialised and updated during training exactly like any other model parameter." style="rounded=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=12;whiteSpace=wrap;align=left;spacingLeft=10;spacingRight=10;" parent="1" vertex="1">
+          <mxGeometry x="2440" y="130" width="640" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="310" value="Positional Embedding Lookup Table" style="text;html=1;fontSize=13;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="2440" y="220" width="380" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="311" value="Position Index" style="rounded=0;fillColor=#1e3a5f;fontColor=#ffffff;strokeColor=#1e3a5f;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="2440" y="250" width="150" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="312" value="Embedding Vector (768 dims)" style="rounded=0;fillColor=#1e3a5f;fontColor=#ffffff;strokeColor=#1e3a5f;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="2590" y="250" width="320" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="313" value="Position 0" style="rounded=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="2440" y="288" width="150" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="314" value="[ 0.31, -0.19, 0.53, -0.10, 0.72, 0.14, ... ]" style="rounded=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="2590" y="288" width="320" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="315" value="Position 1" style="rounded=0;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="2440" y="326" width="150" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="316" value="[ 0.08, 0.23, -0.16, 0.41, 0.09, -0.31, ... ]" style="rounded=0;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="2590" y="326" width="320" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="317" value="Position 2" style="rounded=0;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="2440" y="364" width="150" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="318" value="[ 0.19, -0.08, 0.42, 0.16, -0.53, 0.28, ... ]" style="rounded=0;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="2590" y="364" width="320" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="319" value="..." style="rounded=0;fillColor=#f5f5f5;strokeColor=#999999;fontSize=14;" parent="1" vertex="1">
+          <mxGeometry x="2440" y="402" width="470" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="320" value="Position 511" style="rounded=0;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="2440" y="432" width="150" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="321" value="[ -0.12, 0.34, 0.07, -0.28, 0.15, 0.41, ... ]" style="rounded=0;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="2590" y="432" width="320" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="330" value="How Vectors are Learned" style="text;html=1;fontSize=13;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="2440" y="490" width="300" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="331" value="Random Init" style="rounded=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="2440" y="523" width="130" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3311" value="" style="edgeStyle=orthogonalEdgeStyle;" parent="1" source="331" target="332" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="332" value="Forward Pass" style="rounded=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="2600" y="523" width="130" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3321" value="" style="edgeStyle=orthogonalEdgeStyle;" parent="1" source="332" target="333" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="333" value="Compute Loss" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="2760" y="523" width="130" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3331" value="" style="edgeStyle=orthogonalEdgeStyle;" parent="1" source="333" target="334" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="334" value="Backprop + Update&#xa;position vectors" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="2923" y="518" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="340" value="Sinusoidal vs Learned" style="text;html=1;fontSize=13;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="2440" y="590" width="280" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="341" value="Sinusoidal" style="rounded=0;fillColor=#1e3a5f;fontColor=#ffffff;strokeColor=#1e3a5f;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="2440" y="620" width="300" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="342" value="Learned" style="rounded=0;fillColor=#1e3a5f;fontColor=#ffffff;strokeColor=#1e3a5f;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="2740" y="620" width="300" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="343" value="Fixed formula - no parameters" style="rounded=0;fillColor=#f5f5f5;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="2440" y="655" width="300" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="344" value="Trainable parameters" style="rounded=0;fillColor=#f5f5f5;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="2740" y="655" width="300" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="345" value="Works beyond training length" style="rounded=0;fillColor=#d5e8d4;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="2440" y="690" width="300" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="346" value="Degrades beyond training length" style="rounded=0;fillColor=#f8cecc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="2740" y="690" width="300" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="347" value="Used by original Transformer" style="rounded=0;fillColor=#f5f5f5;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="2440" y="725" width="300" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="348" value="Used by BERT, GPT-2" style="rounded=0;fillColor=#f5f5f5;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="2740" y="725" width="300" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="401" value="RoPE — Rotary Position Embedding" style="text;html=1;fontSize=20;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="3640" y="30" width="500" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="402" value="RoFormer - Su et al. 2021 - Used by LLaMA, Mistral, Gemma, Qwen" style="text;html=1;fontSize=12;fontStyle=2;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="3640" y="62" width="500" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="403" value="Core Idea" style="text;html=1;fontSize=14;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="3640" y="100" width="200" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="404" value="Instead of adding a position vector to the token embedding, RoPE ROTATES the token vector by an angle proportional to its position. The further along the sequence, the larger the rotation angle." style="rounded=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=12;whiteSpace=wrap;align=left;spacingLeft=10;spacingRight=10;" parent="1" vertex="1">
+          <mxGeometry x="3640" y="130" width="660" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="410" value="Rotation Angle per Position" style="text;html=1;fontSize=13;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="3640" y="215" width="320" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="411" value="Token: I&#xa;Position: 0&#xa;Angle: 0 x theta = 0" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;" parent="1" vertex="1">
+          <mxGeometry x="3640" y="250" width="170" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="412" value="Token: understand&#xa;Position: 1&#xa;Angle: 1 x theta = theta" style="rounded=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=center;" parent="1" vertex="1">
+          <mxGeometry x="3830" y="250" width="170" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="413" value="Token: AI&#xa;Position: 2&#xa;Angle: 2 x theta = 2*theta" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=center;" parent="1" vertex="1">
+          <mxGeometry x="4020" y="250" width="170" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="414" value="Token: ...&#xa;Position: n&#xa;Angle: n x theta = n*theta" style="rounded=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;align=center;" parent="1" vertex="1">
+          <mxGeometry x="4210" y="250" width="170" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="415" value="rotate by 0" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;fontStyle=2;" parent="1" source="411" target="412" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="416" value="rotate by theta" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;fontStyle=2;" parent="1" source="412" target="413" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="417" value="rotate by 2*theta" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;fontStyle=2;" parent="1" source="413" target="414" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="420" value="The Key Insight — Relative Position in Attention" style="text;html=1;fontSize=13;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="3640" y="355" width="480" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="421" value="Token A&#xa;pos 2&#xa;angle = 2*theta" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;align=center;" parent="1" vertex="1">
+          <mxGeometry x="3640" y="390" width="140" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="cdHNIuUhN7NNUwohJ-j0-4471" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="422" target="423">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="422" value="Token B&#xa;pos 5&#xa;angle = 5*theta" style="rounded=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=center;" parent="1" vertex="1">
+          <mxGeometry x="3830" y="390" width="140" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="423" value="Relative angle&#xa;= 5*theta - 2*theta&#xa;= 3*theta&#xa;gap = 3 positions" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;align=center;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="4020" y="390" width="170" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="4231" value="angle difference" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;fontStyle=2;" parent="1" source="422" target="423" edge="1">
+          <mxGeometry x="-0.2" y="-2" relative="1" as="geometry">
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4232" value="" style="edgeStyle=orthogonalEdgeStyle;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="421" target="422" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="3780" y="420" as="sourcePoint" />
+            <mxPoint x="4020" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="424" value="The relative distance between tokens is encoded DIRECTLY into the attention score via the angle difference. No explicit position lookup is needed at inference time." style="rounded=1;fillColor=#fffde7;strokeColor=#f0a30a;fontSize=12;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="3640" y="485" width="580" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="430" value="Rotation Angles per Position (theta = 1.0, d_model = 8)" style="text;html=1;fontSize=13;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="3640" y="560" width="500" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="431" value="Token / pos" style="rounded=0;fillColor=#1e3a5f;fontColor=#ffffff;strokeColor=#1e3a5f;fontSize=11;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="3640" y="590" width="120" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="432" value="dim 0/1" style="rounded=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="3760" y="590" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="433" value="dim 2/3" style="rounded=0;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="3850" y="590" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="434" value="dim 4/5" style="rounded=0;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="3940" y="590" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="435" value="dim 6/7" style="rounded=0;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="4030" y="590" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="436" value="I / pos 0" style="rounded=0;fillColor=#f5f5f5;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="3640" y="625" width="120" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="437" value="0.000" style="rounded=0;fillColor=#dae8fc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="3760" y="625" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="438" value="0.000" style="rounded=0;fillColor=#fff2cc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="3850" y="625" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="439" value="0.000" style="rounded=0;fillColor=#d5e8d4;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="3940" y="625" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="4391" value="0.000" style="rounded=0;fillColor=#e1d5e7;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="4030" y="625" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="440" value="understand / pos 1" style="rounded=0;fillColor=#ffffff;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="3640" y="660" width="120" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="441" value="1.000" style="rounded=0;fillColor=#dae8fc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="3760" y="660" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="442" value="0.010" style="rounded=0;fillColor=#fff2cc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="3850" y="660" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="443" value="0.000" style="rounded=0;fillColor=#d5e8d4;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="3940" y="660" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="4431" value="0.000" style="rounded=0;fillColor=#e1d5e7;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="4030" y="660" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="444" value="AI / pos 2" style="rounded=0;fillColor=#f5f5f5;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="3640" y="695" width="120" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="445" value="2.000" style="rounded=0;fillColor=#dae8fc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="3760" y="695" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="446" value="0.020" style="rounded=0;fillColor=#fff2cc;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="3850" y="695" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="447" value="0.000" style="rounded=0;fillColor=#d5e8d4;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="3940" y="695" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="4471" value="0.000" style="rounded=0;fillColor=#e1d5e7;strokeColor=#999999;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="4030" y="695" width="90" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="450" value="Models Using RoPE" style="text;html=1;fontSize=13;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="4460" y="525" width="170" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="451" value="LLaMA 2 and 3" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="4460" y="560" width="200" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="452" value="Mistral 7B" style="rounded=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="4460" y="607" width="200" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="453" value="Gemma (Google)" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="4460" y="657" width="200" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="454" value="Qwen series" style="rounded=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="4460" y="707" width="200" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="455" value="Falcon" style="rounded=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="4460" y="759" width="200" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="460" value="Why RoPE Outperforms Others" style="text;html=1;fontSize=13;fontStyle=1;fillColor=none;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="4160" y="542.5" width="320" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="461" value="Relative position built into attention scores directly - no separate position lookup" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="4160" y="572.5" width="280" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="462" value="Generalises to longer sequences than seen in training - unlike learned embeddings" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="4160" y="632.5" width="280" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="463" value="No extra parameters needed - rotation is computed not stored" style="rounded=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="4160" y="692.5" width="280" height="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
