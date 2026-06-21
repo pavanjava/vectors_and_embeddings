@@ -91,8 +91,8 @@ Calling production embedding APIs.
 
 | File | What it demonstrates |
 |---|---|
-| [`huggingface_playgrouns.py`](External_Dense_Embeddings/huggingface_playgrouns.py) | HuggingFace Inference API for dense embeddings |
-| [`ollama_playground.py`](External_Dense_Embeddings/ollama_playground.py) | Local Ollama embedding endpoint |
+| [`huggingface_playgrouns.py`](5.External_Dense_Embeddings/huggingface_playgrouns.py) | HuggingFace Inference API for dense embeddings |
+| [`ollama_playground.py`](5.External_Dense_Embeddings/ollama_playground.py) | Local Ollama embedding endpoint |
 
 ---
 
